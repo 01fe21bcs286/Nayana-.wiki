@@ -1,14 +1,8 @@
-Roll no:1614
-
-Name:Nayana 
-
-Address:Vijayapur 
-
-Hobbies:Reading 
-
-![Nature ](https://images.app.goo.gl/13SRgYabKwq5rSYf6)
+# Student information
 
 |Roll no|Name|Address|Hobbies|
 |-------|----|-------|-------|
 |1614|Nayana|Vijayapur|Reading|
+
+![](https://th.bing.com/th/id/OIP.s-vDxBIXyZYO1TvLDO3zlgHaFD?pid=ImgDet&rs=1)
 
